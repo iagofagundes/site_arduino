@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">Conceitos Fundamentais</a>
+            <a href="./sensor.html">Sensores de Temperatura</a>
+            <a href="./sistema.html">Sistemas de Controle</a>
+            <a href="./instrumento.html">Instrumentação e Circuitos</a>
+            <a href="./atuadores.html">Sensores, Atuadores e Aplicações</a>
+        </nav>
+    </header>
+    <main>
+        
+
+            <h2>Sensores Analógicos</h2>
+            <p>
+                Sensores analógicos são dispositivos capazes de medir grandezas físicas e transformá-las em sinais elétricos contínuos,
+                geralmente na forma de tensão ou resistência. Esses sinais não são discretos, ou seja, podem assumir diversos valores
+                dentro de uma faixa. Por isso, quando utilizados em microcontroladores, como Arduino, precisam ser convertidos em sinais
+                digitais por meio de um conversor ADC.
+            </p>
+        
+            <h3>Sensor NTC</h3>
+            <p>
+                O sensor NTC (Negative Temperature Coefficient) é um tipo de resistor cuja resistência elétrica diminui à medida que a
+                temperatura aumenta. Ele é muito utilizado por ser simples, barato e sensível a variações térmicas.
+            </p>
+            <ul>
+                <li>Resistência diminui com o aumento da temperatura</li>
+                <li>Alta sensibilidade</li>
+                <li>Baixo custo</li>
+                <li>Curva de resposta não linear</li>
+                <li>Necessita de cálculos ou tabelas para conversão precisa</li>
+            </ul>
+        
+            <h3>Sensor PTC</h3>
+            <p>
+                O sensor PTC (Positive Temperature Coefficient) funciona de maneira oposta ao NTC. Sua resistência aumenta conforme a
+                temperatura sobe. Esse tipo de sensor é muito utilizado em sistemas de proteção, pois limita a corrente quando há aumento
+                de temperatura.
+            </p>
+            <ul>
+                <li>Resistência aumenta com o aumento da temperatura</li>
+                <li>Usado como proteção contra sobreaquecimento</li>
+                <li>Aplicado em circuitos de segurança elétrica</li>
+            </ul>
+        
+            <h3>Termopar Tipo K</h3>
+            <p>
+                O termopar Tipo K é um sensor de temperatura baseado no efeito Seebeck, que ocorre quando dois metais diferentes geram
+                uma tensão elétrica ao serem submetidos a uma diferença de temperatura. Ele é amplamente utilizado em ambientes
+                industriais por suportar temperaturas muito elevadas.
+            </p>
+            <ul>
+                <li>Baseado no efeito Seebeck</li>
+                <li>Composto por ligas de níquel</li>
+                <li>Suporta altas temperaturas</li>
+                <li>Gera sinais em milivolts (mV)</li>
+                <li>Necessita de amplificação e compensação de temperatura</li>
+            </ul>
+        
+            <h3>Tipos de Termopares</h3>
+            <p>
+                Existem diversos tipos de termopares, cada um com materiais diferentes, o que influencia diretamente na faixa de
+                temperatura e na sensibilidade do sensor. A escolha depende da aplicação.
+            </p>
+            <ul>
+                <li>Tipo K → uso geral e altas temperaturas</li>
+                <li>Tipo J → aplicações industriais médias</li>
+                <li>Tipo T → medições de baixa temperatura</li>
+                <li>Tipo E → maior sensibilidade</li>
+            </ul>
+        
+            <h3>Seleção do Sensor</h3>
+            <p>
+                A escolha do sensor ideal é fundamental para o bom funcionamento do sistema. Um sensor inadequado pode gerar erros de
+                medição e comprometer todo o projeto. Por isso, é importante analisar alguns critérios técnicos antes da escolha.
+            </p>
+            <ul>
+                <li>Faixa de temperatura a ser medida</li>
+                <li>Tempo de resposta do sensor</li>
+                <li>Precisão necessária</li>
+                <li>Condições do ambiente (poeira, umidade, vibração)</li>
+                <li>Custo e durabilidade</li>
+                <li>Compatibilidade com o sistema</li>
+            </ul>
+        
+        
+    </main>
+    <footer>
+        by iago &copy; &trade;
+    </footer>
+    <br>
+</body>
+</html>

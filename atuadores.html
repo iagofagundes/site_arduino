@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">Conceitos Fundamentais</a>
+            <a href="./sensor.html">Sensores de Temperatura</a>
+            <a href="./sistema.html">Sistemas de Controle</a>
+            <a href="./instrumento.html">Instrumentação e Circuitos</a>
+            <a href="./atuadores.html">Sensores, Atuadores e Aplicações</a>
+        </nav>
+    </header>
+    <main>
+        
+
+            <h2>5. Sensores, Atuadores e Aplicações</h2>
+        
+            <h3>Sensores</h3>
+            <p>
+                Sensores são dispositivos responsáveis por captar informações do ambiente e transformá-las em sinais elétricos.
+                Eles são fundamentais em sistemas automatizados, pois permitem a interação entre o mundo físico e o sistema eletrônico.
+            </p>
+        
+            <h4>Sensor Ultrassônico</h4>
+            <p>
+                O sensor ultrassônico mede distância com base no tempo que uma onda sonora leva para ir até um objeto e retornar.
+                <nav>
+                    <img src="./foto_ultrasonico.jpg" alt="sensor Ultrassônico">
+                </nav>
+            </p>
+        
+            <h4>Sensor de Cor</h4>
+            <p>
+                O sensor de cor utiliza luz (geralmente RGB) para identificar cores através da reflexão da luz em superfícies.
+                <nav>
+                    <img src="./sensor_cor.jpg" alt="Sensor de Cor">
+                </nav>
+            </p>
+        
+            <h4>Sensor de Vibração</h4>
+            <p>
+                Esse sensor detecta movimentos, impactos ou oscilações, sendo muito utilizado em sistemas de segurança e monitoramento.
+                <nav>
+                    <img src="./sansor_vibracao.jpg" alt="Sensor de Vibração">
+                </nav>
+            </p>
+        
+            <h4>Sensor LDR</h4>
+            <p>
+                O LDR é um sensor cuja resistência elétrica varia conforme a intensidade da luz recebida.
+                Quanto maior a luz, menor a resistência.
+                <nav>
+                    <img src="./sensor_ldr.jpg" alt="Sensor LDR">
+                </nav>
+            </p>
+        
+            <h4>Sensor NTC / PTC</h4>
+            <p>
+                São sensores térmicos baseados na variação de resistência com a temperatura.
+                <nav>
+                    <img src="./sensor_ntc.jpg" alt="Sensor NTC">
+                </nav>
+            </p>
+        
+            <ul>
+                <li>NTC → resistência diminui com o aumento da temperatura</li>
+                <li>PTC → resistência aumenta com o aumento da temperatura</li>
+            </ul>
+        
+            <h3>Atuador Relé</h3>
+            <p>
+                O relé é um dispositivo eletromecânico utilizado para controlar circuitos de maior potência a partir de sinais de baixa potência.
+                Ele funciona através de uma bobina que, ao ser energizada, movimenta contatos internos, permitindo ligar ou desligar circuitos.
+                <nav>
+                    <img src="./sensor_relé.jpg" alt="Sensor Relé">
+                </nav>
+            </p>
+        
+            <ul>
+                <li>Permite controlar cargas maiores</li>
+                <li>Isola circuitos elétricos</li>
+                <li>Muito usado em automação</li>
+            </ul>
+        
+            <h3>Dimerização</h3>
+            <p>
+                A dimerização é o processo de controle da intensidade de luz de um dispositivo, como LEDs ou lâmpadas.
+                No Arduino, esse controle é feito utilizando a técnica de PWM (Modulação por Largura de Pulso).
+                <nav>
+                    <video src="./video_dimer.mp4" muted autoplay></video>
+                </nav>
+            </p>
+        
+            <ul>
+                <li>Controle de brilho de LEDs</li>
+                <li>Economia de energia</li>
+                <li>Ajuste de iluminação</li>
+            </ul>
+        
+            <h3>Funcionamento de um Sistema Completo</h3>
+            <p>
+                Um sistema automatizado segue uma sequência lógica de funcionamento, onde cada componente possui uma função específica.
+            </p>
+        
+            <ul>
+                <li>O sensor coleta dados do ambiente</li>
+                <li>O controlador processa essas informações</li>
+                <li>O atuador executa uma ação</li>
+            </ul>
+        
+            <h3>Exemplo Aplicado</h3>
+            <p>
+                Um exemplo prático de aplicação é um sistema de iluminação automática.
+            </p>
+        
+            <ul>
+                <li>Sensor LDR detecta baixa luminosidade</li>
+                <li>Arduino interpreta o sinal</li>
+                <li>Relé aciona a lâmpada</li>
+            </ul>
+        
+            <h3>Conclusão</h3>
+            <p>
+                Os sistemas de medição são essenciais para a automação moderna, pois permitem integrar o mundo físico com sistemas
+                eletrônicos inteligentes. Através deles, é possível desenvolver soluções eficientes, seguras e automatizadas para
+                diversas aplicações, desde projetos simples até sistemas industriais complexos.
+            </p>
+        
+        
+        
+    </main>
+    <footer>
+        by iago &copy; &trade;
+    </footer>
+    <br>
+</body>
+</html>
